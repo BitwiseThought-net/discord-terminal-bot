@@ -1,4 +1,5 @@
 [![Tests](https://github.com/BitwiseThought-net/discord-terminal-bot/actions/workflows/tests-python.yml/badge.svg)](https://github.com/BitwiseThought-net/discord-terminal-bot/actions/workflows/tests-python.yml)
+[![Secret scan](https://github.com/BitwiseThought-net/discord-terminal-bot/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/BitwiseThought-net/discord-terminal-bot/actions/workflows/secret-scan.yml)
 [![Coverage](https://raw.githubusercontent.com/BitwiseThought-net/discord-terminal-bot/refs/heads/main/badges/coverage-badge.svg)](https://github.com/BitwiseThought-net/discord-terminal-bot/actions/workflows/tests-python.yml)
 [![Tests Passing](https://raw.githubusercontent.com/BitwiseThought-net/discord-terminal-bot/refs/heads/main/badges/tests-badge.svg)](https://github.com/BitwiseThought-net/discord-terminal-bot/actions/workflows/tests-python.yml)
 
